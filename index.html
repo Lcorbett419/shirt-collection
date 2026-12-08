@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="oBhrS7zbSXMf-iJQQf01z6ZHXUf7_Jchmg7EHPfj3WM" />
-    <meta name="description" content="Luke's 197 Nations United - A journey to collect national team football shirts from all 197 countries by visiting them in person. Currently at 35 countries and counting!">
+    <meta name="description" content="Luke's 197 Nations United - A journey to collect national team football shirts from all 197 countries by visiting them in person.">
     <meta name="keywords" content="football shirts, national team jerseys, shirt collection, travel, Luke Corbett, Newcastle United, 197 nations, football kit collection">
     <meta name="author" content="Luke Corbett">
     <meta property="og:title" content="Luke's 197 Nations United">
-    <meta property="og:description" content="Collecting national team football shirts from every country I visit. 35 down, 162 to go!">
+    <meta property="og:description" content="Collecting national team football shirts from every country I visit.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lukes197nations.co.uk">
     <title>Luke's 197 Nations United</title>
@@ -174,7 +174,7 @@
         .progress-bar-fill {
             height: 100%;
             background: linear-gradient(90deg, #28a745 0%, #20c997 100%);
-            width: 17.8%;
+            width: 0;
             transition: width 1s ease-in-out;
             display: flex;
             align-items: center;
@@ -576,12 +576,12 @@
                 </div>
                 <p class="subtitle">A Complete Collection of National Team Shirts</p>
                 
-                <!-- Progress Bar -->
+                <!-- Progress Bar (numbers filled in automatically by updateCounts) -->
                 <div class="progress-container">
                     <div class="progress-bar-bg">
-                        <div class="progress-bar-fill">35</div>
+                        <div class="progress-bar-fill"><span class="count-collected"></span></div>
                     </div>
-                    <div class="progress-text">35 of 197 Countries (17.8% Complete)</div>
+                    <div class="progress-text"><span class="count-collected"></span> of <span class="count-total"></span> Countries (<span class="count-percent"></span>% Complete)</div>
                 </div>
             </header>
 
@@ -599,8 +599,8 @@
                         <label for="filterSelect">🌍 Filter</label>
                         <select id="filterSelect">
                             <option value="all">All Countries</option>
-                            <option value="collected">Collected (35)</option>
-                            <option value="not-collected">Not Yet Visited (162)</option>
+                            <option value="collected">Collected</option>
+                            <option value="not-collected">Not Yet Visited</option>
                         </select>
                     </div>
                     <div class="control-group">
@@ -622,8 +622,8 @@
             <div class="map-container">
                 <h1 style="text-align: center; color: #1e3c72; margin-bottom: 20px;">🗺️ My Collection Map</h1>
                 <p style="text-align: center; color: #555; margin-bottom: 30px; font-size: 1.2em;">
-                    <strong style="color: #28a745;">Green countries</strong> are in my collection (35 visited) • 
-                    <strong style="color: #888;">Grey countries</strong> are on my bucket list (162 to go)
+                    <strong style="color: #28a745;">Green countries</strong> are in my collection (<span class="count-collected"></span> visited) • 
+                    <strong style="color: #888;">Grey countries</strong> are on my bucket list (<span class="count-remaining"></span> to go)
                 </p>
                 <p style="text-align: center; color: #666; margin-bottom: 40px;">
                     Click any country to view details and see my shirt collection!
@@ -639,7 +639,7 @@
                 <p>Welcome to my collection! I'm Luke, a 24-year-old from Newcastle and a massive Newcastle United fan. I'm on an ambitious journey to visit all 197 nations and collect an authentic national team football shirt from each country I step foot in.</p>
                 
                 <p><strong>The Mission:</strong><br>
-                This isn't just about collecting shirts - it's about experiencing the world through football. Every shirt must be acquired in person, in that country. No online orders, no shortcuts. If I want the shirt, I have to make the journey. Currently, I'm at 35 countries and counting, with 162 more adventures ahead of me.</p>
+                This isn't just about collecting shirts - it's about experiencing the world through football. Every shirt must be acquired in person, in that country. No online orders, no shortcuts. If I want the shirt, I have to make the journey. Currently, I'm at <span class="count-collected"></span> countries and counting, with <span class="count-remaining"></span> more adventures ahead of me.</p>
                 
                 <p><strong>Why 197?</strong><br>
                 I'm committed to collecting shirts from every internationally recognized nation - all 193 UN member states plus Kosovo, Taiwan, Palestine, and Vatican City. As for the UK, while Scotland, Wales, and Northern Ireland have their respected own teams, I'm representing the UK through England - my home nation and the shirt closest to my heart as a Geordie.</p>
@@ -651,13 +651,13 @@
                 Growing up in Newcastle, football has always been more than just a sport - it's a way of life. Supporting the Toon through thick and thin taught me about loyalty, passion, and community. I wanted to take that same passion and explore how football connects people across every corner of the globe.</p>
                 
                 <p><strong>The Journey So Far:</strong><br>
-                From the iconic kits of football powerhouses to the rare finds from nations where football is still growing, each of my 35 shirts has its own story. Some were easy to find in official stores, others required hunting through local markets and sports shops, asking locals for help, and sometimes a bit of luck.</p>
+                From the iconic kits of football powerhouses to the rare finds from nations where football is still growing, each of my <span class="count-collected"></span> shirts has its own story. Some were easy to find in official stores, others required hunting through local markets and sports shops, asking locals for help, and sometimes a bit of luck.</p>
                 
                 <p><strong>The Dream:</strong><br>
-                162 countries to go. Some will be easier than others - I'm equally excited about ticking off the football giants and discovering the passion for the game in places where it's less prominent. Every nation, every shirt, every journey matters equally in this quest.</p>
+                <span class="count-remaining"></span> countries to go. Some will be easier than others - I'm equally excited about ticking off the football giants and discovering the passion for the game in places where it's less prominent. Every nation, every shirt, every journey matters equally in this quest.</p>
                 
                 <p><strong>Follow Along:</strong><br>
-                This website will grow as I do. Each new country visited means another shirt added to the collection. Here's to the next 162 adventures! Howay the lads! 🖤🤍</p>
+                This website will grow as I do. Each new country visited means another shirt added to the collection. Here's to the next <span class="count-remaining"></span> adventures! Howay the lads! 🖤🤍</p>
             </div>
         </div>
 
@@ -768,149 +768,218 @@
             {name: "Zimbabwe", flag: "zimbabweflag.png"}
         ];
 
-        // Countries with photos and descriptions
+        // Collected shirts. To add a new country, add one entry here:
+        //   - the key must match the name in the countries list above exactly
+        //   - iso is the two-letter country code (colours the country green on the map)
+        // Everything else (counts, progress bar, filter labels, map) updates automatically.
         const countriesWithPhotos = {
             'Antigua and Barbuda': { 
+                iso: 'AG',
                 photo: 'antiguaandbarbuda.jpeg',
                 description: 'Antigua and Barbuda Home, 2024. One of the most difficult-to-find shirts of the collection. Found in only one store in the world in St Johns.'
             },
             'Argentina': { 
+                iso: 'AR',
                 photo: 'argentina.jpeg',
                 description: 'Argentina Home, 2022. The iconic World Cup winning shirt with Messi, 10 on the back, from his only World Cup win. Classic light blue and white stripes. Picked this up from a respected Football shirt store in Buenos Aires when I visited in 2025.'
             },
             'Austria': { 
+                iso: 'AT',
                 photo: 'austria.jpeg',
                 description: 'Austria Home, 2020. Released for the Euro 2020 tournament, where Austria reached the Round of 16 before being defeated by the eventual champions, Italy. The shirt features white sleeves paired with a deep red body, showcasing a subtle tonal dotted graphic inspired by the Vienna Secession Art Nouveau movement. Additional details include the Austrian flag on the sleeve cuffs and Österreich embroidered beneath the neckline. Purchased at a significant discount from the Puma Store in Vienna.'
             },
             'Belgium': { 
+                iso: 'BE',
                 photo: 'belgium.jpeg',
                 description: 'Belgium Home 2024. An elegant maroon and gold adorned with a royal pattern honoring Belgiums Royal Family. Worn throughout a disappointing Euro 2024 tournament. Picked this shirt up when visiting Brussels and Ghent on a Newcastle away trip'
             },
             'Bolivia': { 
+                iso: 'BO',
                 photo: 'bolivia.jpeg',
                 description: 'Bolivia Home, 2023. Made by Marathon, the shirt features diagonal darker green lines running across the front, giving the shirt a dynamic pattern. As Bolivia was inbetween kits when I was there, I had to order from Marathon Bolivia to my airbnb in La Paz. A successful, navigated challenge helped by my very lovely airbnb lady who saved the day!'
             },
             'Brazil': { 
+                iso: 'BR',
                 photo: 'brazil.jpeg',
                 description: 'Brazil Home, 1998. Bought on the promonade of Copacabana Beach, Rio de Janeiro. A fake, with Ronaldo, 9 on the back.'
             },
             'Canada': { 
+                iso: 'CA',
                 photo: 'canada.jpeg',
                 description: 'Canada Home, 2021. Purchased in Vancouver after touring Alberta and British Columbia with the family.'
             },
             'Chile': { 
+                iso: 'CL',
                 photo: 'chile.jpeg',
                 description: 'Chile Home, 2024. Bought in an Adidas shop in Santiago, the shirt features gradient squares of different sizes, which are left out in the center to create the star from the Chilean flag. Debated heavily whether to buy this and has ended being one of my favourite. Worn when travelling all the way down Chile, from the Atacama desert to Patagonia.'
             },
             'Colombia': { 
+                iso: 'CO',
                 photo: 'colombia.jpeg',
                 description: 'Colombia Home, 1990. A fake, bought in the streets of Bogota for just £9. Will eventually look to replace with a real jersey.'
             },
             'Costa Rica': { 
+                iso: 'CR',
                 photo: 'costarica.jpeg',
                 description: 'Costa Rica Home, 2024 shirt. Bought in San Jose, the design pays homage to the traditional Costa Rican cart, a form of transportation that has become an emblem of Costa Rican identity. Worn when touring the country for 16 days, visiting Puerto Viejo, San Jose, La Fortuna, Monteverde and Manuel Antonio.'
             },
             'Czechia': { 
+                iso: 'CZ',
                 photo: 'czechia.jpeg',
                 description: 'Czechia Home, 2022. A deep red jersey, celebrating the Linden Tree leaf, a Slavic symbol for freedom, with the leaf pattern elegantly covering the front of the shirt. The top reminds me of drinking Pilsner Urquell in a bar, in sunny Prague.'
             },
             'Denmark': { 
+                iso: 'DK',
                 photo: 'denmark.jpeg',
                 description: 'Denmark Home, 2023. Inspired by the 1992 Euro-winning design, this shirt by Hummel is a favourite, much like the country. Toured Denmark for 2 weeks and could not help buying this one.'
             },
             'Dominican Republic': { 
+                iso: 'DO',
                 photo: 'dominicanrepublic.jpeg',
                 description: 'Dominican Republic Home, 2025. A predominantly navy blue base with a subtle patterned texture across the body, the shirt was brought out for DRs first ever appearance in the Gold Cup. My favourite bit about this shirt is the addition of the country outline with the flag, located at the base of the shirt.'
             },
             'United Kingdom': { 
+                iso: 'GB',
                 photo: 'unitedkingdom.jpeg',
                 description: 'England Home, 2018 and England Home, 2026. The 2018 shirt was the first shirt in my collection, created for the 2018 World Cup in Russia. Had my favourite player at the time, Andy Carroll (9), put on the back - even though he never actually officially wore it. The 2026 one is the player addition and in my opinion, one of the best England shirts in my lifetime. '
             },
             'United States': { 
+                iso: 'US',
                 photo: 'usa.jpeg',
                 description: 'United States Home, 2026. The shirt features wavy red and off-white horizontal stripes, paying tribute to the patriotism and flag of The United States of America.'
             },
             'Grenada': { 
+                iso: 'GD',
                 photo: 'grenada.jpeg',
                 description: 'Grenada Home 2022. The joint rarest shirt in the collection, the jersey features all three colours on the flag, green and yellow hoops with a red cuff and neck outline. One of the yellow hoops contains the number 473 written inside - the telephone code of Grenada. Bought directly from the Grenadian FA, located in the capital, St Georges'
             },
             'Hungary': { 
+                iso: 'HU',
                 photo: 'hungary.jpeg',
                 description: 'Hungary Home 2022. A smart shirt, picked up from one of my favourite cities in Europe, Budapest.'
             },
             'Ireland': { 
+                iso: 'IE',
                 photo: 'ireland.jpeg',
                 description: 'Ireland Home 2026. A beautiful green jersey with white and orange trims, closely resembling the Irish flag. Purchased and worn in Dublin when exploring the city, many pubs, Guinness Storehouse and Jameson Distillery.'
             },
             'Italy': { 
+                iso: 'IT',
                 photo: 'italy.jpeg',
                 description: 'Italy Home, 2024. The iconic royal blue of Italy, featuring the Italian tricolours on the three adidas stripes, the shirt has DiMarco (3) on the back. Worn so far in Milan, Turin, Como, Venice and Bergamo.'
             },
             'Jamaica': { 
+                iso: 'JM',
                 photo: 'jamaica.jpeg',
                 description: 'Jamaica Home, 2021. A clean look in gold with black and green detailing on the back collar and sleeve cuffs, whilst the Jamaican flag rests on both shoulders.'
             },
             'Kenya': { 
-               photo: 'kenya.jpeg',
-               description: 'Kenya Third, 2024. After five incredible days on safari in the Masai Mara followed by a whistle-stop tour of Nairobi, some magic from my Mum got me this shirt. The jersey is manufactured by East West Fashions and features the outline of a Lion, the National Animal of Kenya.'
+                iso: 'KE',
+                photo: 'kenya.jpeg',
+                description: 'Kenya Third, 2024. After five incredible days on safari in the Masai Mara followed by a whistle-stop tour of Nairobi, some magic from my Mum got me this shirt. The jersey is manufactured by East West Fashions and features the outline of a Lion, the National Animal of Kenya.'
             },
             'Malta': { 
+                iso: 'MT',
                 photo: 'malta.jpeg',
                 description: 'Malta Home, 2022. Picked up at the National Football Stadium in Ta\' Qali. A memorable lads\' trip kind of taking in the historic streets of the capital Valletta, the ancient walled city of Mdina, and the nightlife of Footloose in St Julian\'s.'
             },
             'Moldova': { 
+                iso: 'MD',
                 photo: 'moldova.jpeg',
                 description: 'Moldova Away 2022. A stunning shirt subty covered in traditional Moldovan patterns. Visted in November 2026 and became one of my favourite European countries. Worn in Chisinau, Orheiul Vechi but not when visiting in Transnistria!'
             },
             'Netherlands': { 
+                iso: 'NL',
                 photo: 'netherlands.jpeg',
                 description: 'Netherlands Home, 2024. The most I have ever spent on a shirt, bought in Amsterdam 2025, with Botman 14 on the back.'
             },
             'Panama': { 
+                iso: 'PA',
                 photo: 'panama.jpeg',
                 description: 'Panama Home, 2024. One of my favourite countries, this Panama shirt is annoyingly a fake, but looking to replace it with the real replica.'
             },
             'Paraguay': { 
+                iso: 'PY',
                 photo: 'paraguay.jpeg',
                 description: 'Paraguay Home, 2024. Purchased in Asuncion, the shirt pays homage to the Paraguayan Harp, the national instrument. Once bought, I then dragged my girlfriend to 5 different puma stores looking to put Miggy Almiron on the back - sadly unsuccessful.'
             },
             'Peru': { 
+                iso: 'PE',
                 photo: 'peru.jpeg',
                 description: 'Peru Home, 2024. A classy shirt with the iconic red sash standing out against the gold accents. Purchased in Lima at an adidas store on the cliffs edge. Then worn whilst climbing the 4 day hike to Macchu Picchu.'
             },
             'Portugal': { 
+                iso: 'PT',
                 photo: 'portugal.jpeg',
                 description: 'Portugal Away 2024, brought out for the 2024 Euros. The kit features an all-over graphic with an Azulejo-style pattern, that reminds me of the beautiful tiled buildings in Porto and Lisbon.'
             },
             'Slovakia': { 
+                iso: 'SK',
                 photo: 'slovakia.jpeg',
                 description: 'Slovakia Home, 2020. A stunning shirt, paying tribute to the Tetras Mountain Range, and made for the 2020 Euros. Sadly not yet travelled to the Tetras but picked this shirt up when in Bratislava in June 2022.'
             },
             'Slovenia': { 
+                iso: 'SI',
                 photo: 'slovenia.jpeg',
                 description: 'Slovenia Home 2026.Part of the "Heart Beats for Slovenia" collection, the jersey features a graphic design inspired by Mount Triglav, the highest peak in Slovenia. Purchased in Ljubljana and worn whilst exploring the stunning alpine scenery of Lakes Bled and Bohinj'
             },
             'Saint Lucia': { 
+                iso: 'LC',
                 photo: 'saintlucia.jpeg',
                 description: ' Saint Lucia Away, 2023. A blue base with subtle geometric patterns and horizontal stripes. Yellow accents appear around the collar and cuffs, with the iconic shape of the Pitons running down the shoulders. Commemorative dates of 1979 adorn the sleeve trims, the year of Saint Lucia independence. One of my favourite countries, this shirt brings back a lot of memories.'
             },
             'Sweden': { 
+                iso: 'SE',
                 photo: 'sweden.jpeg',
                 description: 'Sweden Home, 2024. Inspired by a Swedish Midsummer, the shirt features subtle rings around the crest, representing the 24-hour daylight experienced during the longest day of the year. I found this shirt in Stockholm and pondered for ages whether to get Isak on the back - thank goodness I did not!!'
             },
             'Estonia': { 
+                iso: 'EE',
                 photo: 'estonia.jpeg',
                 description: 'Estonia Home, 2024. Featuring a bold blue base, the shirt showcases a distinctive dark blue chevron pattern across the front, complemented by white side panels and a clean white round neck collar. Bought from Baltic Shirts when visiting Tallinn and Narva.'
             },
             'Latvia': { 
+                iso: 'LV',
                 photo: 'latvia.jpeg',
                 description: 'Latvia Home, 2024. Featuring the traditional carmine red as its primary color the shirt incorporates striking orange accents, including three shoulder stripes and side panels. There is notably a subtle, embossed Eleven Wolves logo in the chest, a symbol of Latvian sporting pride. Purchased when visiting Riga and Cesis.'
             },
             'Uruguay': { 
+                iso: 'UY',
                 photo: 'uruguay.jpeg',
                 description: 'Uruguay Home, 2024. A simple, clean design with a half white, half black collar, brought out for the 2024 Copa America, of which they finished 3rd. Have great memories of wearing this shirt in an almost-hurricane in Punta del Este'
             }
         };
+
+        // Fills in every count on the site from the data above
+        function updateCounts() {
+            const collected = Object.keys(countriesWithPhotos).length;
+            const total = countries.length;
+            const remaining = total - collected;
+            const percent = (collected / total * 100).toFixed(1);
+
+            const fill = (selector, value) =>
+                document.querySelectorAll(selector).forEach(el => el.textContent = value);
+            fill('.count-collected', collected);
+            fill('.count-remaining', remaining);
+            fill('.count-total', total);
+            fill('.count-percent', percent);
+
+            document.querySelector('.progress-bar-fill').style.width = percent + '%';
+
+            const filter = document.getElementById('filterSelect');
+            filter.options[1].text = `Collected (${collected})`;
+            filter.options[2].text = `Not Yet Visited (${remaining})`;
+        }
+
+        // Warns in the browser console (F12) if a new entry has a typo
+        Object.entries(countriesWithPhotos).forEach(([name, shirt]) => {
+            if (!countries.some(c => c.name === name)) {
+                console.warn(`"${name}" doesn't match any name in the countries list - check the spelling.`);
+            }
+            if (!shirt.iso) {
+                console.warn(`"${name}" has no iso code, so it won't turn green on the map.`);
+            }
+        });
 
         const grid = document.getElementById('countriesGrid');
         const modal = document.getElementById('shirtModal');
@@ -1085,6 +1154,7 @@
             }
         });
 
+        updateCounts();
         renderCountries();
     </script>
     
@@ -1125,13 +1195,13 @@
                 exclude: ["AQ"]
             }));
 
-            var collectedCountries = {
-                'AG': true, 'AR': true, 'AT': true, 'BE': true, 'BO': true, 'BR': true,
-                'CA': true, 'CL': true, 'CO': true, 'CR': true, 'CZ': true, 'DK': true,
-                'DO': true, 'EE': true, 'GB': true, 'GD': true, 'HU': true, 'IE': true, 'IT': true,
-                'JM': true, 'KE': true, 'LV': true, 'MD': true, 'MT': true, 'NL': true, 'PA': true, 'PY': true, 'PE': true,
-                'PT': true, 'SI': true, 'SK': true, 'LC': true, 'SE': true, 'US': true, 'UY': true
-            };
+            // Built automatically from the iso codes in countriesWithPhotos
+            var collectedCountries = {};
+            Object.values(countriesWithPhotos).forEach(function(shirt) {
+                if (shirt.iso) {
+                    collectedCountries[shirt.iso] = true;
+                }
+            });
 
             var territoryToCountry = {
                 'GL': 'DK',
